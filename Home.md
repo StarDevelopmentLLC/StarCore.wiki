@@ -33,5 +33,5 @@ maven { url 'https://jitpack.io' }
 ```
 ### Gradle
 ```
-compileOnly 'com.github.StarDevelopmentLLC:StarCore:0.1.0'
+compileOnly 'com.github.StarDevelopmentLLC:StarCore:<version>'
 ```

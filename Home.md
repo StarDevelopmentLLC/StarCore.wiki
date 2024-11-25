@@ -1,0 +1,33 @@
+Welcome to the StarCore wiki!  
+This wiki will guide you through the use of the plugin and what it is intended for. For a quick installation guide for server owners, please see below
+# Server Owner - Installation Guide
+1. Download the plugin from an official source. 
+2. Put the downloaded file into your `plugins` folder
+3. **RESTART** the server to let the plugin generate the files and folders it needs
+4. Configure the plugin as you wish in the config.yml file as you see fit
+# Developer - Installation Guide
+1. Choose a Build Tool (EX: Maven or Gradle)
+2. Add the repository (See the repository section for Maven and Gradle blocks)
+3. Add the dependency (See the dependency section for Maven and Gradle blocks)
+4. Follow the rest of the wiki pages for how to use the library
+## Repository
+### Maven
+```
+<repository>
+    <id>jitpack.io</id>
+    <url>https://jitpack.io</url>
+</repository>
+```
+### Gradle
+```
+maven { url 'https://jitpack.io' }
+```
+## Dependency
+### Maven
+```
+<dependency>
+    <groupId>com.github.StarDevelopmentLLC</groupId>
+    <artifactId>StarCore</artifactId>
+    <version>0.1.0</version>
+</dependency>
+```

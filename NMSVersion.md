@@ -1,0 +1,1 @@
+A simple enum to detect the current server NMS version and stored as an enum value. This is initialized on the first reference of the class. This also defined the officially supported versions that StarCore supports

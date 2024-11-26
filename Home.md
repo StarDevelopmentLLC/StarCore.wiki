@@ -8,7 +8,8 @@ This wiki will guide you through the use of the plugin and what it is intended f
 # Developer - Installation Guide
 1. Choose a Build Tool (EX: Maven or Gradle)
 2. Add the repository (See the repository section for Maven and Gradle blocks)
-3. Add the dependency (See the dependency section for Maven and Gradle blocks)
+3. Take a look at the [releases page](https://github.com/StarDevelopmentLLC/StarCore/releases) to figure out which version you need
+3. Add the dependency (See the dependency section for Maven and Gradle blocks), replace `<version>` with your chosen version
 4. Follow the rest of the wiki pages for how to use the library
 ## Repository
 ### Maven

@@ -1,0 +1,1 @@
+This class allows you to store coordinates without a world. For example, in a minigame setup, you don't want to tie things directly to the world and instead provide that later when it is loaded. Constructors, instance and static methods exist to convert to and from Locations

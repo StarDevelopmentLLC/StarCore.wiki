@@ -1,0 +1,2 @@
+This class is a wrapper around the BoostedYAML dependency that is shaded into StarCore and it adds a way to create default values that have comments in a single method call. Otherwise, it has pass-through methods to the BoostedYAML library for YamlDocument.  
+This is because in earlier versions of Spigot, comments cannot be set in code and they are not retained if the config is modified at runtime. This allows me to do that without having to worry about that.

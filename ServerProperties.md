@@ -1,0 +1,1 @@
+This class allows the **reading** of the server.properties file at run-time

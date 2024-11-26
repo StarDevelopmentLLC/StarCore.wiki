@@ -30,6 +30,7 @@ maven { url 'https://jitpack.io' }
     <groupId>com.github.StarDevelopmentLLC</groupId>
     <artifactId>StarCore</artifactId>
     <version>0.1.0</version>
+    <scope>provided</scope>
 </dependency>
 ```
 ### Gradle

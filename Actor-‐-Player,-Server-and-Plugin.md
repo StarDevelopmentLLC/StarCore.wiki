@@ -1,3 +1,4 @@
 The `Actor` class and it's sub classes allow a way to send messages on an arbitrary actor without having to worry about checking it.  
-The `Actor.of()` method will handle this automatically and all `of()` methods cache the values.  
-Players are prioritized first in the generic `of(Object)` method
+You can create `Actor`s in multiple ways  
+- Using the `Actor.of()` methods to get a direct return of the different types of Actors. This method requires knowing which type of actor that you have
+- Using the `Actor.create()` method to get an actor that is based on the passed in argument. This method does not need to know which type of actor that you have and will use instanceof checks to determine if you have a Player, Server or Plugin based actor. Players have the highest priority in this chain of checks

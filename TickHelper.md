@@ -1,0 +1,1 @@
+This is a class that is a bit poorly designed and some updates will be coming to it in the future, but it provides a way to map names to their tick equivalent in world time, there are also constants for the different divisions of the standard Minecraft day

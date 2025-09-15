@@ -15,25 +15,25 @@ This wiki will guide you through the use of the plugin and what it is intended f
 ### Maven
 ```
 <repository>
-    <id>jitpack.io</id>
-    <url>https://jitpack.io</url>
+    <id>stardev-releases</id>
+    <url>https://repo.stardevllc.com/releases</url>
 </repository>
 ```
 ### Gradle
 ```
-maven { url 'https://jitpack.io' }
+maven { url 'https://repo.stardevllc.com/releases' }
 ```
 ## Dependency
 ### Maven
 ```
 <dependency>
-    <groupId>com.github.StarDevelopmentLLC</groupId>
+    <groupId>com.stardevllc</groupId>
     <artifactId>StarCore</artifactId>
-    <version>0.1.0</version>
+    <version>{VERSION}</version>
     <scope>provided</scope>
 </dependency>
 ```
 ### Gradle
 ```
-compileOnly 'com.github.StarDevelopmentLLC:StarCore:<version>'
+compileOnly 'com.stardevllc:StarCore:{VERSION}'
 ```
